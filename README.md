@@ -1,27 +1,63 @@
-# Guilherme — AI Engineer
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-en-dark.svg">
+  <img src="assets/hero-en-light.svg" width="100%" alt="Guilherme Pinheiro, AI engineer. The agent proposes, code decides, and a person answers the rest.">
+</picture>
 
-I build agentic and multi-agent systems that run in production: LangGraph orchestration, RAG, MCP tool calling, evals and LLMOps.
-Five years of full-stack work (Python/FastAPI, React/TypeScript) behind it, so the agents ship inside real products.
+I build AI agents for work where a wrong answer costs money, privacy or trust. That means LangGraph, MCP and RAG on one side, and rules, tests and human approval on the other. Behind it are five years of full-stack development in Python and TypeScript, so the agents end up inside products people can use.
 
-## Featured projects
+**[Open the portfolio](https://full-stack-ai-portfolio.vercel.app)** · [LinkedIn](https://www.linkedin.com/in/guilhermelvl/) · [frasy.com.br](https://frasy.com.br)
 
-- **H-Q-MAS** — 11 LangGraph agents that anonymize Portuguese clinical text with entity-level consensus. F1 79.1 vs 49.3 baseline, 94.1% privacy recall. *(MSc research, UFC)*
-- **Frasy** — live captions and translation running on-device (Whisper + Opus-MT on WebGPU) with cloud/local model fallback, turned into spaced-repetition vocabulary games. 136 OpenSpec specs, 19 CI workflows (tests, security, performance). → [repo](https://github.com/GuilhermeLVL/babel-play)
-- **Editorial Intelligence Terminal** — LangGraph pipeline that turns ingested sources into editorial agendas, with a deterministic (non-LLM) relevance filter, Pydantic-validated structured outputs and a Reflexion-style critique step; its RAG chat cites its sources. → [repo](https://github.com/GuilhermeLVL/Agente-de-Marketing)
+English · [Português](README.pt-BR.md) · [Español](README.es.md)
 
-## How I build
+## Projects you can try now
 
-- Spec-driven development with OpenSpec: the spec is written before the code.
-- Evals and regression tests on every LLM behavior that matters.
-- Human approval gates on AI-assisted engineering.
-- **The LLM suggests; code decides.**
+Click a picture to open the demo. It runs in your browser, with no sign-up, and tells you what is simulated.
 
-## Stack
+<p align="center">
+  <a href="https://full-stack-ai-portfolio.vercel.app/projects?p=tollsign"><img src="assets/en/tollsign.webp" width="49%" alt="Tollsign: The attack fooled the agent in 101 of 115 answers. None would have paid without human approval."></a>
+  <a href="https://full-stack-ai-portfolio.vercel.app/projects?p=medialens"><img src="assets/en/medialens.webp" width="49%" alt="MediaLens: The agent never writes SQL. Every number carries the query behind it. More than 3,100 automated tests."></a><br>
+  <a href="https://full-stack-ai-portfolio.vercel.app/projects?p=frasy"><img src="assets/en/frasy.webp" width="49%" alt="Frasy: Speech recognition and translation run on your own device, in the browser."></a>
+  <a href="https://full-stack-ai-portfolio.vercel.app/projects?p=hqmas"><img src="assets/en/hqmas.webp" width="49%" alt="H-Q-MAS: Eight agents find 14 types of personal data in clinical records. Master's research at UFC."></a><br>
+  <a href="https://full-stack-ai-portfolio.vercel.app/projects?p=patio"><img src="assets/en/patio.webp" width="49%" alt="Pátio: 95% of trucks left full and on time over 60 simulated shifts. A fixed rule reached 88%, no help 34%."></a>
+  <a href="https://full-stack-ai-portfolio.vercel.app/projects?p=onfly"><img src="assets/en/remendo.webp" width="49%" alt="Remendo: In four rehearsed source changes, the table came back identical. In the fifth, the data was gone and it said so."></a><br>
+  <a href="https://full-stack-ai-portfolio.vercel.app/projects?p=nexustranslate"><img src="assets/en/nexustranslate.webp" width="49%" alt="NexusTranslate: The model alone got 0 of 23 company terms right on new sentences. With the glossary, 23 of 23."></a>
+  <a href="https://full-stack-ai-portfolio.vercel.app/projects?p=poliglota"><img src="assets/en/poliglota.webp" width="49%" alt="Poliglota: A decision enters the minutes only when both sides agreed, with the exact words."></a>
+</p>
 
-Python · FastAPI · LangGraph · LangChain · LangSmith · RAG · MCP · React · TypeScript · PostgreSQL · Docker · AWS · GCP
+## What is behind each one
 
-## Links
+| Project | Details |
+| --- | --- |
+| **[Tollsign](https://full-stack-ai-portfolio.vercel.app/projects?p=tollsign)**<br>[Code](https://github.com/GuilhermeLVL/mandatepay) | The attack fooled the agent in 101 of 115 answers. None would have paid without human approval.<br><sub>LangGraph, MCP, FastAPI</sub> |
+| **[MediaLens](https://full-stack-ai-portfolio.vercel.app/projects?p=medialens)**<br>[Code](https://github.com/GuilhermeLVL/medialens) | The agent never writes SQL. Every number carries the query behind it. More than 3,100 automated tests.<br><sub>LangGraph, MCP, DuckDB, OpenTelemetry</sub> |
+| **[Frasy](https://full-stack-ai-portfolio.vercel.app/projects?p=frasy)**<br>[Code](https://github.com/GuilhermeLVL/babel-play) | Speech recognition and translation run on your own device, in the browser.<br><sub>Whisper, WebGPU, ONNX, Postgres</sub> |
+| **[H-Q-MAS](https://full-stack-ai-portfolio.vercel.app/projects?p=hqmas)**<br>[Research](https://full-stack-ai-portfolio.vercel.app/case-study/hqmas) | Eight agents find 14 types of personal data in clinical records. Master's research at UFC.<br><sub>LangGraph, BERTimbau + LoRA, spaCy</sub> |
+| **[Pátio](https://full-stack-ai-portfolio.vercel.app/projects?p=patio)**<br>[Code](https://github.com/GuilhermeLVL/patio) | 95% of trucks left full and on time over 60 simulated shifts. A fixed rule reached 88%, no help 34%.<br><sub>Simulation, computer vision, Three.js</sub> |
+| **[Remendo](https://full-stack-ai-portfolio.vercel.app/projects?p=onfly)**<br>[Code](https://github.com/GuilhermeLVL/remendo) | In four rehearsed source changes, the table came back identical. In the fifth, the data was gone and it said so.<br><sub>Python, FastAPI, Pydantic, SQLite</sub> |
+| **[NexusTranslate](https://full-stack-ai-portfolio.vercel.app/projects?p=nexustranslate)**<br>[Code](https://github.com/GuilhermeLVL/GOOGLE-HACKATON) | The model alone got 0 of 23 company terms right on new sentences. With the glossary, 23 of 23.<br><sub>WebAssembly, small local models</sub> |
+| **[Poliglota](https://full-stack-ai-portfolio.vercel.app/projects?p=poliglota)**<br>[Code](https://github.com/GuilhermeLVL/agente-de-comunica--o-poliglota) | A decision enters the minutes only when both sides agreed, with the exact words.<br><sub>Whisper, WebAssembly, Gemini Live</sub> |
 
-[Portfolio](https://full-stack-ai-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/guilhermelvl/)
+## More projects
 
-<sub>Most of my work lives in private repositories; the portfolio has architecture write-ups and metrics.</sub>
+- **[Marketing AI](https://full-stack-ai-portfolio.vercel.app/projects?p=marketing-ai)** ([GitHub](https://github.com/GuilhermeLVL/Agente-de-Marketing)). Turns legal and financial news into editorial briefs that cite the source. Hybrid RAG with pgvector.
+- **[Product Research Agent](https://full-stack-ai-portfolio.vercel.app/projects?p=pesquisa)** ([GitHub](https://github.com/GuilhermeLVL/product-research-agent)). A Claude Code plugin with eight subagents. A claim without a source goes back for correction.
+- **[Nexus Extractor](https://full-stack-ai-portfolio.vercel.app/projects?p=nexus)** ([GitHub](https://github.com/GuilhermeLVL/nexus-extractor-pro)). A Chrome extension that downloads media and investigates where each image came from.
+- **[Balcão](https://full-stack-ai-portfolio.vercel.app/projects?p=balcao)** ([GitHub](https://github.com/GuilhermeLVL/balcao)). Answers customers from the store policy. When the policy has no answer, it calls a person.
+- **[Comanda](https://full-stack-ai-portfolio.vercel.app/projects?p=comanda)** ([GitHub](https://github.com/GuilhermeLVL/comanda)). Tables, kitchen, stock and delivery orders for small restaurants.
+- **[Fechamento](https://full-stack-ai-portfolio.vercel.app/projects?p=fechamento)** ([GitHub](https://github.com/GuilhermeLVL/fechamento)). Matches invoices, charges and bank entries. Exact rules settle, doubts wait for a person.
+- **[Turma do ML](https://full-stack-ai-portfolio.vercel.app/projects?p=turma)** ([GitHub](https://github.com/GuilhermeLVL/turma-do-ml)). Machine learning lessons written by agents that only use numbered sources.
+
+## How I work
+
+- **I write the spec before the code.** [Frasy](https://github.com/GuilhermeLVL/babel-play/tree/main/openspec) has 136 of them.
+- **I test the model against a baseline.** If a fixed rule does the job, I use the rule.
+- **I keep the numbers that look bad.** They are in the project READMEs.
+- **I ask for approval before anything that costs money or cannot be undone.**
+
+## Tools
+
+- **AI:** LangGraph, LangChain, MCP, RAG, evals, LangSmith, Langfuse, OpenTelemetry
+- **Back end:** Python, FastAPI, Pydantic, PostgreSQL, pgvector, DuckDB, Node.js
+- **Front end:** React, TypeScript, Vite, Tailwind CSS, Three.js
+- **Models on the device:** Whisper, WebGPU, ONNX Runtime, WebAssembly
+- **Infrastructure:** Docker, GitHub Actions, AWS, GCP
