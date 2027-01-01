@@ -40,6 +40,7 @@ Haz clic en una imagen para abrir la demostración. Funciona en el navegador, si
 ## Más proyectos
 
 - **[Marketing AI](https://full-stack-ai-portfolio.vercel.app/projects?p=marketing-ai)** ([GitHub](https://github.com/GuilhermeLVL/Agente-de-Marketing)). Convierte noticias jurídicas y financieras en temas que citan la fuente. RAG híbrido con pgvector.
+- **[Ligação](https://full-stack-ai-portfolio.vercel.app/projects?p=ligacao)** ([GitHub](https://github.com/GuilhermeLVL/ligacao)). Sigue una llamada de atención, cubre los datos personales en el texto y en el sonido y encuentra la respuesta con la fuente.
 - **[Agente de Investigación](https://full-stack-ai-portfolio.vercel.app/projects?p=pesquisa)** ([GitHub](https://github.com/GuilhermeLVL/product-research-agent)). Plugin de Claude Code con ocho subagentes. Una afirmación sin fuente vuelve para corrección.
 - **[Nexus Extractor](https://full-stack-ai-portfolio.vercel.app/projects?p=nexus)** ([GitHub](https://github.com/GuilhermeLVL/nexus-extractor-pro)). Extensión de Chrome que descarga medios e investiga de dónde vino cada imagen.
 - **[Balcão](https://full-stack-ai-portfolio.vercel.app/projects?p=balcao)** ([GitHub](https://github.com/GuilhermeLVL/balcao)). Responde al cliente con la política de la tienda. Si la política no tiene respuesta, llama a una persona.

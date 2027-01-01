@@ -40,6 +40,7 @@ Click a picture to open the demo. It runs in your browser, with no sign-up, and 
 ## More projects
 
 - **[Marketing AI](https://full-stack-ai-portfolio.vercel.app/projects?p=marketing-ai)** ([GitHub](https://github.com/GuilhermeLVL/Agente-de-Marketing)). Turns legal and financial news into editorial briefs that cite the source. Hybrid RAG with pgvector.
+- **[Ligação](https://full-stack-ai-portfolio.vercel.app/projects?p=ligacao)** ([GitHub](https://github.com/GuilhermeLVL/ligacao)). Follows a support call, covers personal data in text and sound, and finds the answer with its source.
 - **[Product Research Agent](https://full-stack-ai-portfolio.vercel.app/projects?p=pesquisa)** ([GitHub](https://github.com/GuilhermeLVL/product-research-agent)). A Claude Code plugin with eight subagents. A claim without a source goes back for correction.
 - **[Nexus Extractor](https://full-stack-ai-portfolio.vercel.app/projects?p=nexus)** ([GitHub](https://github.com/GuilhermeLVL/nexus-extractor-pro)). A Chrome extension that downloads media and investigates where each image came from.
 - **[Balcão](https://full-stack-ai-portfolio.vercel.app/projects?p=balcao)** ([GitHub](https://github.com/GuilhermeLVL/balcao)). Answers customers from the store policy. When the policy has no answer, it calls a person.
