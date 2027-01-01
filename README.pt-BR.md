@@ -46,7 +46,7 @@ Clique em uma imagem para abrir a demonstração. Ela roda no navegador, sem cad
 - **[Agente de Pesquisa](https://full-stack-ai-portfolio.vercel.app/projects?p=pesquisa)** ([GitHub](https://github.com/GuilhermeLVL/product-research-agent)). Plugin do Claude Code com oito subagentes. Afirmação sem fonte volta para correção.
 - **[Nexus Extractor](https://full-stack-ai-portfolio.vercel.app/projects?p=nexus)** ([GitHub](https://github.com/GuilhermeLVL/nexus-extractor-pro)). Extensão do Chrome que baixa mídias e investiga de onde veio cada imagem.
 - **[Balcão](https://full-stack-ai-portfolio.vercel.app/projects?p=balcao)** ([GitHub](https://github.com/GuilhermeLVL/balcao)). Responde o cliente com a política da loja. Quando a política não tem resposta, chama uma pessoa.
-- **[Comanda](https://full-stack-ai-portfolio.vercel.app/projects?p=comanda)** ([GitHub](https://github.com/GuilhermeLVL/comanda)). Mesas, cozinha, estoque e pedidos de entrega para restaurantes pequenos.
+- **[Comanda](https://full-stack-ai-portfolio.vercel.app/projects?p=comanda)** ([GitHub](https://github.com/GuilhermeLVL/comanda)). Um restaurante com uma tela para cada pessoa: totem, cozinha, salão, entregas e dono. Dá para provocar 16 problemas, e o servidor MCP só age com aprovação.
 - **[Fechamento](https://full-stack-ai-portfolio.vercel.app/projects?p=fechamento)** ([GitHub](https://github.com/GuilhermeLVL/fechamento)). Cruza notas, cobranças e extrato. Regra exata dá baixa, dúvida espera uma pessoa.
 - **[Turma do ML](https://full-stack-ai-portfolio.vercel.app/projects?p=turma)** ([GitHub](https://github.com/GuilhermeLVL/turma-do-ml)). Aulas de machine learning escritas por agentes que só usam fontes numeradas.
 

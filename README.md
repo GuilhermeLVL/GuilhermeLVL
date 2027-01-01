@@ -46,7 +46,7 @@ Click a picture to open the demo. It runs in your browser, with no sign-up, and 
 - **[Product Research Agent](https://full-stack-ai-portfolio.vercel.app/projects?p=pesquisa)** ([GitHub](https://github.com/GuilhermeLVL/product-research-agent)). A Claude Code plugin with eight subagents. A claim without a source goes back for correction.
 - **[Nexus Extractor](https://full-stack-ai-portfolio.vercel.app/projects?p=nexus)** ([GitHub](https://github.com/GuilhermeLVL/nexus-extractor-pro)). A Chrome extension that downloads media and investigates where each image came from.
 - **[Balcão](https://full-stack-ai-portfolio.vercel.app/projects?p=balcao)** ([GitHub](https://github.com/GuilhermeLVL/balcao)). Answers customers from the store policy. When the policy has no answer, it calls a person.
-- **[Comanda](https://full-stack-ai-portfolio.vercel.app/projects?p=comanda)** ([GitHub](https://github.com/GuilhermeLVL/comanda)). Tables, kitchen, stock and delivery orders for small restaurants.
+- **[Comanda](https://full-stack-ai-portfolio.vercel.app/projects?p=comanda)** ([GitHub](https://github.com/GuilhermeLVL/comanda)). A restaurant with one screen per person: kiosk, kitchen, tables, delivery and owner. 16 failures you can trigger, plus an MCP server where a person approves.
 - **[Fechamento](https://full-stack-ai-portfolio.vercel.app/projects?p=fechamento)** ([GitHub](https://github.com/GuilhermeLVL/fechamento)). Matches invoices, charges and bank entries. Exact rules settle, doubts wait for a person.
 - **[Turma do ML](https://full-stack-ai-portfolio.vercel.app/projects?p=turma)** ([GitHub](https://github.com/GuilhermeLVL/turma-do-ml)). Machine learning lessons written by agents that only use numbered sources.
 
