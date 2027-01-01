@@ -1,4 +1,8 @@
-<a href="https://full-stack-ai-portfolio.vercel.app"><img src="assets/hero-es.webp" width="100%" alt="Guilherme Pinheiro, ingeniero de IA"></a>
+<a href="https://full-stack-ai-portfolio.vercel.app"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-es.webp">
+  <source type="image/avif" srcset="assets/hero-es.avif">
+  <img src="assets/hero-es.webp" width="100%" alt="Guilherme Pinheiro, ingeniero de IA">
+</picture></a>
 
 Construyo agentes de IA para trabajos en los que un error cuesta dinero, privacidad o confianza. De un lado, LangGraph, MCP y RAG. Del otro, reglas, pruebas y aprobación humana. Detrás hay cinco años de desarrollo full stack en Python y TypeScript, así que los agentes terminan dentro de productos que la gente puede usar.
 
