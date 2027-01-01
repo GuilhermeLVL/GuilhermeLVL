@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-en-dark.svg">
-  <img src="assets/hero-en-light.svg" width="100%" alt="Guilherme Pinheiro, AI engineer. The agent proposes, code decides, and a person answers the rest.">
-</picture>
+<a href="https://full-stack-ai-portfolio.vercel.app"><img src="assets/hero-en.webp" width="100%" alt="Guilherme Pinheiro, AI engineer"></a>
 
 I build AI agents for work where a wrong answer costs money, privacy or trust. That means LangGraph, MCP and RAG on one side, and rules, tests and human approval on the other. Behind it are five years of full-stack development in Python and TypeScript, so the agents end up inside products people can use.
 
