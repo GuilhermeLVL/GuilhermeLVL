@@ -1,8 +1,8 @@
-<a href="https://full-stack-ai-portfolio.vercel.app"><picture>
+<picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-en.webp">
   <source type="image/avif" srcset="assets/hero-en.avif">
   <img src="assets/hero-en.webp" width="100%" alt="Guilherme Pinheiro, AI engineer">
-</picture></a>
+</picture>
 
 I build AI agents for work where a wrong answer costs money, privacy or trust. That means LangGraph, MCP and RAG on one side, and rules, tests and human approval on the other. Behind it are five years of full-stack development in Python and TypeScript, so the agents end up inside products people can use.
 
