@@ -47,7 +47,7 @@ Haz clic en una imagen para abrir la demostración. Funciona en el navegador, si
 - **[Nexus Extractor](https://full-stack-ai-portfolio.vercel.app/projects?p=nexus)** ([GitHub](https://github.com/GuilhermeLVL/nexus-extractor-pro)). Extensión de Chrome que descarga medios e investiga de dónde vino cada imagen.
 - **[Balcão](https://full-stack-ai-portfolio.vercel.app/projects?p=balcao)** ([GitHub](https://github.com/GuilhermeLVL/balcao)). Responde al cliente con la política de la tienda. Si la política no tiene respuesta, llama a una persona.
 - **[Comanda](https://full-stack-ai-portfolio.vercel.app/projects?p=comanda)** ([GitHub](https://github.com/GuilhermeLVL/comanda)). Un restaurante con una pantalla para cada persona: tótem, cocina, mesas, entregas y dueño. Puedes provocar 16 problemas, y el servidor MCP solo actúa con aprobación.
-- **[Fechamento](https://full-stack-ai-portfolio.vercel.app/projects?p=fechamento)** ([GitHub](https://github.com/GuilhermeLVL/fechamento)). Cruza facturas, cobros y movimientos bancarios. La regla exacta concilia, la duda espera a una persona.
+- **[Fechamento](https://full-stack-ai-portfolio.vercel.app/projects?p=fechamento)** ([GitHub](https://github.com/GuilhermeLVL/fechamento)). Suelta una carpeta con facturas y extractos mezclados, y los lee, los cruza y guarda un registro que delata alteraciones. Ninguna conciliación errónea en 200 meses simulados.
 - **[Turma do ML](https://full-stack-ai-portfolio.vercel.app/projects?p=turma)** ([GitHub](https://github.com/GuilhermeLVL/turma-do-ml)). Quince clases de machine learning en video, de un minuto o de diez, escritas por agentes que solo usan fuentes numeradas. La búsqueda encuentra el segundo en que se dijo algo.
 
 ## Cómo trabajo

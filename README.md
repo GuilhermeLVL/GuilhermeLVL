@@ -47,7 +47,7 @@ Click a picture to open the demo. It runs in your browser, with no sign-up, and 
 - **[Nexus Extractor](https://full-stack-ai-portfolio.vercel.app/projects?p=nexus)** ([GitHub](https://github.com/GuilhermeLVL/nexus-extractor-pro)). A Chrome extension that downloads media and investigates where each image came from.
 - **[Balcão](https://full-stack-ai-portfolio.vercel.app/projects?p=balcao)** ([GitHub](https://github.com/GuilhermeLVL/balcao)). Answers customers from the store policy. When the policy has no answer, it calls a person.
 - **[Comanda](https://full-stack-ai-portfolio.vercel.app/projects?p=comanda)** ([GitHub](https://github.com/GuilhermeLVL/comanda)). A restaurant with one screen per person: kiosk, kitchen, tables, delivery and owner. 16 failures you can trigger, plus an MCP server where a person approves.
-- **[Fechamento](https://full-stack-ai-portfolio.vercel.app/projects?p=fechamento)** ([GitHub](https://github.com/GuilhermeLVL/fechamento)). Matches invoices, charges and bank entries. Exact rules settle, doubts wait for a person.
+- **[Fechamento](https://full-stack-ai-portfolio.vercel.app/projects?p=fechamento)** ([GitHub](https://github.com/GuilhermeLVL/fechamento)). Drop a folder of mixed invoices and bank files, from Brazilian XML to UBL, and it reads, matches and keeps a tamper-evident trail. 0 wrong settlements in 200 simulated months.
 - **[Turma do ML](https://full-stack-ai-portfolio.vercel.app/projects?p=turma)** ([GitHub](https://github.com/GuilhermeLVL/turma-do-ml)). Fifteen machine learning lessons on video, in one minute or ten, written by agents that only use numbered sources. Search finds the second something was said.
 
 ## How I work
