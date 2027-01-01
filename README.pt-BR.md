@@ -40,6 +40,7 @@ Clique em uma imagem para abrir a demonstração. Ela roda no navegador, sem cad
 
 ## Mais projetos
 
+- **[Arquivo Vivo](https://full-stack-ai-portfolio.vercel.app/projects?p=arquivo)** ([GitHub](https://github.com/GuilhermeLVL/arquivo-vivo)). Pergunte quanto custou um contrato público e compare quatro buscas: palavra, embeddings, híbrida e reordenada. Avaliação de RAG com 3.245 perguntas.
 - **[Marketing AI](https://full-stack-ai-portfolio.vercel.app/projects?p=marketing-ai)** ([GitHub](https://github.com/GuilhermeLVL/Agente-de-Marketing)). Transforma notícia jurídica e financeira em pauta que cita a origem. RAG híbrido com pgvector.
 - **[Ligação](https://full-stack-ai-portfolio.vercel.app/projects?p=ligacao)** ([GitHub](https://github.com/GuilhermeLVL/ligacao)). Acompanha uma chamada de atendimento, cobre os dados pessoais no texto e no som e acha a resposta com a fonte.
 - **[Agente de Pesquisa](https://full-stack-ai-portfolio.vercel.app/projects?p=pesquisa)** ([GitHub](https://github.com/GuilhermeLVL/product-research-agent)). Plugin do Claude Code com oito subagentes. Afirmação sem fonte volta para correção.
